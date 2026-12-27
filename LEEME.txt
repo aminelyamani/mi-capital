@@ -1,0 +1,26 @@
+MI CAPITAL - PWA INSTALABLE
+
+Contenido:
+- index.html: aplicación
+- manifest.webmanifest: configuración de instalación
+- sw.js: caché y soporte sin conexión
+- icon.svg: icono
+
+IMPORTANTE: para instalar una PWA, el contenido debe publicarse en una dirección HTTPS (o en localhost). No se puede instalar correctamente abriendo index.html directamente desde Descargas.
+
+Publicación sencilla:
+1. Sube los cuatro archivos a un repositorio de GitHub.
+2. En Settings > Pages, activa Deploy from a branch y selecciona la rama principal y la carpeta raíz.
+3. Abre la URL HTTPS que te proporciona GitHub Pages en Chrome en tu Samsung.
+4. Menú ⋮ > Añadir a pantalla de inicio / Instalar aplicación.
+
+Los datos se guardan en el almacenamiento local del navegador del dispositivo. No se sincronizan ni se envían a un servidor. Usa periódicamente “Crear copia de seguridad”. Si borras los datos del sitio o cambias de dispositivo, importa/recupera la copia manualmente (la restauración desde archivo aún no está implementada; conserva el JSON).
+
+Cifras iniciales:
+- Saldo en cuenta: 2.600 € (2.200 € de ahorros + 400 € ya retirados)
+- Venta de skins prevista: 460 € (no incluida en el saldo hasta registrarla como ingreso)
+- Nómina mensual: 2.000 €
+- Presupuesto de gastos: 760 € (160 + 300 + 200 + 100)
+- Ahorro mensual objetivo: 1.100 €
+- Ingreso extraordinario previsto en junio: 3.500 € (añadir cuando se cobre)
+- Objetivo: 13.000 € en julio de 2027
